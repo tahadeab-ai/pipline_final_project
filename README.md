@@ -224,6 +224,16 @@ python mock_api.py
 python -m unittest discover tests -v
 ```
 
+### Offline pipeline sanity check
+
+After installing the requirements, run the end-to-end check from the repository root.
+
+```bash
+python -m unittest tests.test_pipeline_e2e -v
+```
+
+The check generates temporary CSV, JSON, and SQLite inputs and forces the API fallback with a mocked connection error. It verifies accepted and rejected CSV rows, derived fields, source lineage, and creation of the log and state files. It runs on CPU and covers a forced run. Live HTTP, MongoDB, web scraping, incremental cache behavior, and repository datasets are outside its scope.
+
 ---
 
 ## 8. المخرجات الناتجة (Output Files & Database)
