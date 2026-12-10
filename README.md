@@ -367,3 +367,9 @@ The check generates temporary CSV, JSON, and SQLite inputs and forces the API fa
 - الالتزام بنفس عقد الواجهة: `extract()` تُرجع `DataFrame` (أو تُحوَّل إليه في `main.py`)، و `get_fingerprint()` تدعم المعالجة التزايدية.
 - استخدام بيانات احتياطية محلية (`mock_fallback_path` للـ MongoDB و `fallback_html_path` للـ Web Scraper) لضمان عمل الـ Pipeline حتى في حال انقطاع الاتصال بالشبكة أو الخدمة الخارجية.
 - إضافة قسم إعدادات مستقل في `config.yaml` لكل مصدر (`mongodb` و `web_scraper`) مع دعم التشغيل/الإيقاف عبر مفتاح `enabled`.
+
+## Code license and data rights
+
+The [MIT License](LICENSE) applies only to the original Python source code and tests. It does not cover any student records or datasets, checked-in sample data, databases, logs, generated exports, or third-party materials. A code license does not grant permission to use or redistribute those materials.
+
+See [Contributing and attribution](CONTRIBUTING.md) for safe fixture and contribution guidance.
