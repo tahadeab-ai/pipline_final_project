@@ -8,7 +8,7 @@ The [Git commit history](https://github.com/tahadeab-ai/pipline_final_project/co
 
 Use purpose-built generated fixtures and a temporary database. Do not add or redistribute existing student inputs, exports, SQLite files, rejected rows, or logs. Keep a record of the fixture generator and schema, avoid real identifiers, and share sample records only when independently generated for the test.
 
-No repository-wide license has been established. The Git history records code contributions from separate account names. Verify the source and permission for those contributions before adopting a code license. Any future code license must exclude datasets, generated output, and other material unless independently cleared.
+The [MIT License](LICENSE) applies only to the original Python source code and tests. It does not cover any student records or datasets, checked-in sample data, databases, logs, generated exports, or third-party materials. A code license does not grant permission to use or redistribute those materials.
 
 Describe the ETL stage touched by your change and include the exact tests run against isolated fixtures. Do not run migrations against shared services or include private data in bug reports.
 
