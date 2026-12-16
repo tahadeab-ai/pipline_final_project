@@ -1,5 +1,12 @@
 # خط أنابيب تكامل وهندسة بيانات الطلاب (Student Data Integration & ETL Pipeline)
 
+[![MIT license for repository code](https://img.shields.io/badge/Code%20license-MIT-334155?style=flat-square)](LICENSE)
+[![Offline ETL validation on pull requests](https://github.com/tahadeab-ai/pipline_final_project/actions/workflows/pr-validation.yml/badge.svg?branch=main&event=pull_request)](https://github.com/tahadeab-ai/pipline_final_project/actions/workflows/pr-validation.yml)
+
+[![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![MongoDB connector](https://img.shields.io/badge/MongoDB-00684A?style=flat-square&logo=mongodb&logoColor=white)](https://www.mongodb.com/docs/)
+
 مشروع متكامل لهندسة وتكامل البيانات من مصادر متعددة وتجهيزها لأنظمة التحليل والذكاء الاصطناعي، مبني وفق أفضل الممارسات الهندسية ومبادئ البنية البرمجية النظيفة (Modular Architecture).
 
 ---
