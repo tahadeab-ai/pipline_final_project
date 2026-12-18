@@ -56,10 +56,10 @@ class TestMongoDBSource(unittest.TestCase):
             auto_fallback=True
         )
         fp_before = source.get_fingerprint()
-        self.assertTrue(len(fp_before) == 32)
+        self.assertTrue(len(fp_before) == 64)
         source.extract()
         fp_after = source.get_fingerprint()
-        self.assertTrue(len(fp_after) == 32)
+        self.assertTrue(len(fp_after) == 64)
 
     @patch("app.sources.mongodb_source.MongoClient")
     def test_extraction_from_live_client(self, mock_client_cls):

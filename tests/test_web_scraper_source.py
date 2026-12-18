@@ -99,7 +99,7 @@ class TestWebScraperSource(unittest.TestCase):
             auto_fallback=True
         )
         fp = source.get_fingerprint()
-        self.assertTrue(len(fp) == 32)
+        self.assertTrue(len(fp) == 64)
 
 
 if __name__ == "__main__":
