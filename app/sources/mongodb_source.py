@@ -68,9 +68,9 @@ class MongoDBSource(BaseSource):
         """Computes hash based on extracted documents for incremental tracking."""
         if self._raw_docs is not None:
             serialized = json.dumps(self._raw_docs, sort_keys=True, default=str)
-            return hashlib.md5(serialized.encode("utf-8")).hexdigest()
+            return hashlib.sha256(serialized.encode("utf-8")).hexdigest()
         if self.mock_fallback_path and self.mock_fallback_path.exists():
-            return hashlib.md5(self.mock_fallback_path.read_bytes()).hexdigest()
+            return hashlib.sha256(self.mock_fallback_path.read_bytes()).hexdigest()
         return ""
 
     def _load_mock_fallback(self, reason: str) -> List[Dict[str, Any]]:

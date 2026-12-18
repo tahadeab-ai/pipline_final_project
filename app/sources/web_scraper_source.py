@@ -75,9 +75,9 @@ class WebScraperSource(BaseSource):
     def get_fingerprint(self) -> str:
         """Computes MD5 hash of raw HTML markup."""
         if self._raw_html:
-            return hashlib.md5(self._raw_html.encode("utf-8")).hexdigest()
+            return hashlib.sha256(self._raw_html.encode("utf-8")).hexdigest()
         if self.fallback_html_path and self.fallback_html_path.exists():
-            return hashlib.md5(self.fallback_html_path.read_bytes()).hexdigest()
+            return hashlib.sha256(self.fallback_html_path.read_bytes()).hexdigest()
         return ""
 
    
